@@ -1,0 +1,26 @@
+{
+  "funds": {
+    "earth": {
+      "name": "Spaceship Earth",
+      "url": "https://www.spaceshipvoyagercharts.com/earth.csv"
+    },
+    "universe": {
+      "name": "Spaceship Universe",
+      "url": "https://www.spaceshipvoyagercharts.com/universe.csv"
+    },
+    "origin": {
+      "name": "Spaceship Origin",
+      "url": "https://www.spaceshipvoyagercharts.com/origin.csv"
+    },
+    "galaxy": {
+      "name": "Spaceship Galaxy",
+      "url": "https://www.spaceshipvoyagercharts.com/galaxy.csv"
+    },
+    "explorer": {
+      "name": "Spaceship Explorer",
+      "url": "https://www.spaceshipvoyagercharts.com/explorer.csv"
+    }
+  },
+  "max_rows": 990,
+  "output_directory": "~/Downloads"
+}
