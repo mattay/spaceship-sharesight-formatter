@@ -18,9 +18,9 @@ Options:
   --version     Show version
 
 Examples:
-  spaceship-formatter.py earth
-  spaceship-formatter.py earth universe
-  spaceship-formatter.py --all
+  spaceship-sharesight-formatter.py earth
+  spaceship-sharesight-formatter.py earth universe
+  spaceship-sharesight-formatter.py --all
 """
 
 import csv
@@ -163,7 +163,12 @@ def process_fund(fund_name: str, config: Dict[str, Any]) -> None:
         print(f"Taking most recent {min(len(rows), max_rows)} rows...")
 
         output = convert_to_sharesight(rows, max_rows)
-        filename = f"sharesight_{fund_name}.csv"
+
+        # Handle output directory
+        output_dir = Path(config.get("output_directory", ".")).expanduser()
+        output_dir.mkdir(parents=True, exist_ok=True)
+
+        filename = output_dir / f"sharesight_{fund_name}.csv"
 
         with open(filename, "w") as f:
             f.write(output)
